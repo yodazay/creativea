@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e5f451">
+  <meta name="description" content="Discover Tunisian creators, explore their work and build better brand collaborations with talent.tn.">
+  <meta name="robots" content="noindex,nofollow">
+  <title>talent.tn — Find creators who move people</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 8.8c0 5.5-8.8 11-8.8 11s-8.8-5.5-8.8-11A4.8 4.8 0 0 1 12 6.4a4.8 4.8 0 0 1 8.8 2.4Z"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.8 14A8.7 8.7 0 0 1 10 3.2 8.8 8.8 0 1 0 20.8 14Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h9m4 0h3M4 17h3m4 0h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m18 6-12 12M6 6l12 12"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m9 6 10 6-10 6z"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.7 6.6-4.4m-6.6 7 6.6 4.1"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-8.8 8.4 9 9 0 0 1-3.8-.9L3 21l1.8-4.8a8.2 8.2 0 1 1 16.2-4.7Z"/></symbol>
+  </svg>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="/" data-page-route="home" aria-label="talent.tn home">
+        <span class="brand-mark">t.</span><span class="brand-word">talent<span>.tn</span></span>
+      </a>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
+        <a href="/discover" data-page-route="discover" data-i18n="navDiscover">Discover</a>
+        <a href="/brands" data-page-route="brands" data-i18n="navBrands">For brands</a>
+        <a href="/creators" data-page-route="creators" data-i18n="navCreators">For creators</a>
+        <a href="/gifting" data-page-route="gifting" data-i18n="navGifting">Gifting</a>
+        <a href="/how-it-works" data-page-route="how" data-i18n="navHow">How it works</a>
+      </nav>
+
+      <div class="header-actions">
+        <label class="sr-only" for="languageSelect" data-i18n="language">Language</label>
+        <select id="languageSelect" class="language-select" aria-label="Choose language">
+          <option value="en">EN</option><option value="fr">FR</option><option value="ar">عربي</option>
+        </select>
+        <button class="icon-button theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" title="Toggle theme">
+          <svg class="icon" aria-hidden="true"><use href="#i-moon"></use></svg>
+        </button>
+        <button class="shortlist-trigger" id="shortlistTrigger" type="button" aria-label="Open shortlist">
+          <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg><span data-i18n="shortlist">Shortlist</span><span class="shortlist-count" id="shortlistCount">0</span>
+        </button>
+        <a class="button button-primary header-cta" href="/contact" data-page-route="contact" data-open-brief data-i18n="startCampaign">Start a campaign</a>
+        <button class="icon-button menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Open navigation">
+          <svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero-section" id="home" data-page="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="heroEyebrow">Tunisia's creator network</span></div>
+          <h1 data-i18n="heroTitle" data-i18n-rich="true">Find creators who <em>move</em> people.</h1>
+          <p class="hero-lede" data-i18n="heroLede">Meet the voices shaping culture in Tunisia. Discover creators by city, community and content style, then turn the right match into a real collaboration.</p>
+          <div class="hero-actions">
+            <a class="button button-primary button-large" href="/discover" data-page-route="discover" data-i18n="exploreCreators">Explore creators <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <a class="button button-secondary button-large" href="/brands" data-page-route="brands" data-i18n="imBrand">I'm a brand</a>
+          </div>
+          <button class="scene-finder-trigger" id="sceneFinderToggle" type="button" aria-expanded="false" aria-controls="sceneFinderPanel"><span data-i18n="sceneFinderToggle">Find my scene</span><svg class="icon scene-finder-chevron" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+          <div class="hero-footnote"><span class="status-dot"></span><span data-i18n="heroFootnote">A focused network for brands, agencies and independent creators.</span></div>
+        </div>
+
+        <div class="hero-art" aria-label="A preview of creator portfolios">
+          <div class="hero-art-topline"><span>THE CREATOR INDEX</span><button class="hero-join-button" type="button" data-open-creator><span data-i18n="applyToJoin">Apply to join</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></button></div>
+          <div class="hero-art-main">
+            <div class="hero-art-label">01 <span>—</span> CULTURE IN MOTION</div>
+            <div class="hero-art-title">Made of<br><i>many voices.</i></div>
+            <div class="hero-art-stamp">TUNISIA<br><b>CREATORS</b><br>2026</div>
+            <div class="hero-art-bottom"><span>Stories worth<br>stopping for.</span><span class="hero-art-arrow"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span></div>
+          </div>
+          <div class="hero-art-side hero-art-side-a"><span>FOOD / TUNIS</span><b>Good taste<br>travels.</b><i>PROJECT 04</i></div>
+          <div class="hero-art-side hero-art-side-b"><span>STYLE / LA MARSA</span><b>Everyday,<br>reframed.</b><i>PROJECT 01</i></div>
+          <div class="hero-art-index">A LOCAL POINT OF VIEW <span>◆</span></div>
+        </div>
+      </div>
+      <div class="hero-rule"><div class="container hero-rule-inner"><span>01 / DISCOVER</span><span>02 / CONNECT</span><span>03 / COLLABORATE</span><span>MADE IN TUNISIA</span></div></div>
+    </section>
+
+    <section class="scene-finder-panel" id="sceneFinderPanel" data-page="home" aria-labelledby="sceneFinderTitle" aria-hidden="true" inert>
+      <div class="scene-finder-inner">
+        <div class="container">
+          <div class="scene-finder-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="sceneFinderKicker">A GOOD PLACE TO START</span></div><h2 id="sceneFinderTitle" data-i18n="sceneFinderTitle">What kind of story are you here to tell?</h2></div><p data-i18n="sceneFinderLede">Pick a scene. We’ll find a creator whose world fits.</p></div>
+          <div class="scene-choice-grid" role="group" aria-label="Choose a lifestyle scene">
+            <button class="scene-choice" type="button" data-scene="court" aria-pressed="false"><img src="./assets/padel-team.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"><span>01 / MOVEMENT</span><b data-i18n="sceneCourt">Court time</b><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></button>
+            <button class="scene-choice" type="button" data-scene="matcha" aria-pressed="false"><img src="./assets/matcha.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"><span>02 / RITUAL</span><b data-i18n="sceneMatcha">Matcha break</b><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></button>
+            <button class="scene-choice" type="button" data-scene="coast" aria-pressed="false"><img src="./assets/coast.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"><span>03 / ESCAPE</span><b data-i18n="sceneCoast">Coastal reset</b><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></button>
+          </div>
+          <div class="scene-result" id="sceneResult" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="integrity-strip" data-page="home" aria-label="Demo content notice">
+      <div class="container integrity-inner">
+        <span class="demo-pill"><span class="demo-dot"></span><span data-i18n="demoLabel">DEMO ENVIRONMENT</span></span>
+        <p data-i18n="demoNotice">Creator profiles, audience figures, rates and portfolio concepts on this preview are illustrative. No live partnerships or verification claims are being made.</p>
+        <a href="/creators#trust" data-page-route="creators" data-i18n="howDemo">How we handle trust <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+      </div>
+    </section>
+
+    <section class="city-life-section section-space" data-page="home" aria-labelledby="cityLifeTitle">
+      <div class="container">
+        <div class="city-life-heading">
+          <div><div class="eyebrow"><span class="eyebrow-line"></span><span>THE EVERYDAY EDIT</span></div><h2 id="cityLifeTitle">Play loud.<br><i>Live well.</i></h2></div>
+          <p>Padel after work, matcha between plans, and the people who make every outing a story. Explore the scenes creators are already turning into culture.</p>
+        </div>
+        <div class="city-life-grid">
+          <article class="city-life-story">
+            <figure class="city-life-photo"><img src="./assets/padel.jpg" alt="A woman playing padel on an indoor blue court" width="1200" height="1000" loading="lazy" decoding="async"><span>01 / GAME ON</span></figure>
+            <div class="city-life-copy"><span class="city-life-kicker">THE SOCIAL COURT</span><h3>Padel, after hours</h3><p>Movement meets community: shared courts, new routines, and a little friendly competition.</p><a href="https://www.pexels.com/photo/young-woman-playing-indoor-padel-tennis-35248374/" target="_blank" rel="noreferrer">Photo: Anhelina Vasylyk / Pexels</a></div>
+          </article>
+          <article class="city-life-story">
+            <figure class="city-life-photo"><img src="./assets/padel-team.jpg" alt="Four women with padel rackets meeting on a blue indoor court" width="1200" height="1000" loading="lazy" decoding="async"><span>02 / YOUR PEOPLE</span></figure>
+            <div class="city-life-copy"><span class="city-life-kicker">SQUAD GOALS</span><h3>Bring your people</h3><p>Good games become better stories when the whole crew shows up.</p><a href="https://www.pexels.com/photo/group-of-women-playing-indoor-padel-tennis-35248501/" target="_blank" rel="noreferrer">Photo: Anhelina Vasylyk / Pexels</a></div>
+          </article>
+          <article class="city-life-story">
+            <figure class="city-life-photo"><img src="./assets/pilates.jpg" alt="A woman training on a Pilates reformer in a bright studio" width="1200" height="1000" loading="lazy" decoding="async"><span>03 / RESET</span></figure>
+            <div class="city-life-copy"><span class="city-life-kicker">MOVE YOUR WAY</span><h3>Strong looks different</h3><p>A little focus, a good playlist, and a routine that feels like yours.</p><a href="https://www.pexels.com/photo/active-woman-exercising-on-pilates-reformer-25596680/" target="_blank" rel="noreferrer">Photo: Ahmet Kurt / Pexels</a></div>
+          </article>
+          <article class="city-life-story">
+            <figure class="city-life-photo"><img src="./assets/matcha.jpg" alt="A glass of iced matcha latte on a colorful terrazzo table" width="1200" height="1000" loading="lazy" decoding="async"><span>04 / LITTLE RITUALS</span></figure>
+            <div class="city-life-copy"><span class="city-life-kicker">A FRESH PAUSE</span><h3>Matcha, then everything</h3><p>One bright little pause before the next plan, post, or meetup.</p><a href="https://www.pexels.com/photo/iced-matcha-latte-on-vibrant-terrazzo-table-32300845/" target="_blank" rel="noreferrer">Photo: Samet Burak Daglioglu / Pexels</a></div>
+          </article>
+          <article class="city-life-story">
+            <figure class="city-life-photo"><img src="./assets/healthy-bowl.jpg" alt="A colorful yogurt bowl with fresh kiwi, berries, and granola" width="1200" height="1000" loading="lazy" decoding="async"><span>05 / FEEL GOOD</span></figure>
+            <div class="city-life-copy"><span class="city-life-kicker">GOOD IN, GOOD OUT</span><h3>Make time for breakfast</h3><p>Fresh colors, an unhurried start, and a small ritual worth sharing.</p><a href="https://www.pexels.com/photo/sliced-kiwi-and-nuts-in-ceramic-bowl-6823328/" target="_blank" rel="noreferrer">Photo: Antoni Shkraba / Pexels</a></div>
+          </article>
+          <article class="city-life-story">
+            <figure class="city-life-photo"><img src="./assets/coast.jpg" alt="A Mediterranean coastal town between green mountains and the sea" width="1200" height="1000" loading="lazy" decoding="async"><span>06 / ESCAPE</span></figure>
+            <div class="city-life-copy"><span class="city-life-kicker">WEEKEND STATE OF MIND</span><h3>Take the long way</h3><p>Trade the group chat for sea air and an afternoon with nowhere to be.</p><a href="https://www.pexels.com/photo/scenic-mediterranean-coastal-town-view-36899275/" target="_blank" rel="noreferrer">Photo: Umut Raw / Pexels</a></div>
+          </article>
+        </div>
+        <p class="city-life-note">Editorial inspiration. These photos are not creator profiles or sponsored work.</p>
+      </div>
+    </section>
+
+    <section class="home-process-section section-space" data-page="home">
+      <div class="container">
+        <div class="section-heading"><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="howEyebrow">A clearer way to collaborate</span></div><h2 data-i18n="howTitle" data-i18n-rich="true">From first idea to <i>final post.</i></h2><p data-i18n="howLede">A thoughtful process for both sides. No endless back-and-forth to get started.</p></div>
+        <div class="home-steps">
+          <article class="home-step"><span class="home-step-number">01 / DISCOVER</span><h3 data-i18n="directoryTitle" data-i18n-rich="true">Meet your next <i>creator.</i></h3><p data-i18n="brandPoint1">Discover by audience, city and content category</p></article>
+          <article class="home-step"><span class="home-step-number">02 / REVIEW</span><h3 data-i18n="workTitle" data-i18n-rich="true">Start with the <i>work.</i></h3><p data-i18n="brandPoint2">Review portfolio concepts and indicative packages</p></article>
+          <article class="home-step"><span class="home-step-number">03 / COLLABORATE</span><h3 data-i18n="brandTitle" data-i18n-rich="true">Good work starts with a <i>good match.</i></h3><p data-i18n="brandPoint3">Send one structured brief instead of scattered DMs</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="work-section section-space home-featured-section" data-page="home">
+      <div class="container">
+        <div class="section-heading section-heading-split">
+          <div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="workEyebrow">Beyond the follower count</span></div><h2 data-i18n="workTitle" data-i18n-rich="true">Start with the <i>work.</i></h2><p data-i18n="workLede">A creator's point of view is the real introduction. Explore sample portfolio directions and the stories they could tell.</p></div>
+          <a class="text-link" href="/discover" data-page-route="discover" data-i18n="browseProfiles">Browse creator profiles <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        </div>
+        <div class="work-grid home-work-grid" id="homeWorkGrid" aria-live="polite"></div>
+        <p class="section-footnote" data-i18n="workDisclaimer">Portfolio tiles are fictional concept work created to demonstrate the product experience.</p>
+      </div>
+    </section>
+
+    <section class="home-pathways-section section-space" data-page="home">
+      <div class="container home-pathways">
+        <article class="home-pathway home-pathway-brand">
+          <div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span><span data-i18n="forBrands">For brands</span></div>
+          <h2 data-i18n="brandTitle" data-i18n-rich="true">Good work starts with a <i>good match.</i></h2>
+          <p data-i18n="brandLede">Brief a campaign, compare relevant creators and keep the conversation organised. Start with a focused shortlist or ask for a managed recommendation.</p>
+          <a class="button button-sea button-large" href="/brands" data-page-route="brands" data-i18n="navBrands">For brands <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        </article>
+        <article class="home-pathway home-pathway-creator">
+          <div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="forCreators">For creators</span></div>
+          <h2 data-i18n="creatorTitle" data-i18n-rich="true">Turn your audience into <i>opportunity.</i></h2>
+          <p data-i18n="creatorLede">Build a profile that gives brands more than a follower count. Show your work, explain your style and make it easier for the right partnerships to find you.</p>
+          <a class="button button-primary button-large" href="/creators" data-page-route="creators" data-i18n="navCreators">For creators <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="discover-dashboard" data-page="discover" aria-labelledby="discoverHeroTitle">
+      <div class="discover-dashboard-dark">
+        <div class="container">
+          <div class="discover-intro-grid">
+            <div class="discover-intro-copy">
+              <div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span><span data-i18n="directoryEyebrow">Find the right fit</span></div>
+              <h1 id="discoverHeroTitle" data-i18n="discoverHeroTitle" data-i18n-rich="true">Find creators to <i>make things move.</i></h1>
+              <p data-i18n="discoverHeroLede">Browse standout voices in style, sport, food and city life.</p>
+              <label class="search-field discover-search"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg><span class="sr-only" data-i18n="searchCreators">Search creators</span><input id="creatorSearch" type="search" autocomplete="off" placeholder="Search by name, city or style…" data-i18n-placeholder="searchPlaceholder"></label>
+            </div>
+            <a class="discover-how-card" href="/how-it-works" data-page-route="how">
+              <span class="discover-how-icon"><svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg></span>
+              <span class="discover-how-arrow"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span>
+              <span class="discover-how-label" data-i18n="navHow">How it works</span>
+              <strong data-i18n="howTitle" data-i18n-rich="true">From first idea to <i>final post.</i></strong>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="container spotlight-shell">
+        <div class="spotlight-header"><div><h2 class="spotlight-kicker" id="featuredCreatorTitle" data-i18n="featuredCreators">Creators with a point of view</h2><span class="spotlight-count"><b>8</b> <span data-i18n="sampleProfiles">sample profiles in this preview</span></span></div><a href="/discover#creators" data-page-route="discover" data-i18n="browseProfiles">Browse creator profiles <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></div>
+        <div class="spotlight-grid" id="featuredCreatorGrid"></div>
+      </div>
+    </section>
+
+    <section class="work-section section-space" id="work" data-page="discover">
+      <div class="container">
+        <div class="section-heading section-heading-split">
+          <div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="workEyebrow">Beyond the follower count</span></div><h2 data-i18n="workTitle" data-i18n-rich="true">Start with the <i>work.</i></h2><p data-i18n="workLede">A creator's point of view is the real introduction. Explore sample portfolio directions and the stories they could tell.</p></div>
+          <a class="text-link" href="/discover#creators" data-page-route="discover" data-i18n="browseProfiles">Browse creator profiles <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        </div>
+        <div class="work-grid" id="workGrid" aria-live="polite"></div>
+        <div class="discover-media-strip" aria-label="Lifestyle concept photography">
+          <figure><img src="./assets/city-run.jpg" alt="A group of friends jogging together across a city bridge" loading="lazy" decoding="async"><figcaption>RUN CLUB / COTTONBRO STUDIO · PEXELS</figcaption></figure>
+          <figure><img src="./assets/healthy-bowl.jpg" alt="A fresh fruit and yogurt breakfast bowl" loading="lazy" decoding="async"><figcaption>EVERYDAY WELLNESS / ANTONI SHKRABA · PEXELS</figcaption></figure>
+          <figure><img src="./assets/coast.jpg" alt="A Mediterranean coastal town and mountain view" loading="lazy" decoding="async"><figcaption>LOCAL ESCAPES / UMUT RAW · PEXELS</figcaption></figure>
+        </div>
+        <p class="section-footnote" data-i18n="workDisclaimer">Portfolio tiles are fictional concept work created to demonstrate the product experience.</p>
+      </div>
+    </section>
+
+    <section class="directory-section section-space" id="creators" data-page="discover">
+      <div class="container">
+        <div class="section-heading section-heading-split directory-heading">
+          <div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="directoryEyebrow">Find the right fit</span></div><h2 data-i18n="directoryTitle" data-i18n-rich="true">Meet your next <i>creator.</i></h2><p data-i18n="directoryLede">Explore the sample creator index. Filter by location, category, platform and audience.</p></div>
+          <div class="directory-heading-note"><strong>8</strong><span data-i18n="sampleProfiles">sample profiles in this preview</span></div>
+        </div>
+
+        <div class="directory-layout">
+          <aside class="filter-panel" aria-label="Creator filters">
+            <div class="filter-panel-head"><div><span class="filter-kicker" data-i18n="directoryTools">DIRECTORY TOOLS</span><h3 data-i18n="refine">Refine your search</h3></div><button class="text-button" id="resetFilters" type="button" data-i18n="reset">Reset</button></div>
+            <form id="filtersForm">
+              <div class="filter-field"><label for="filterCity" data-i18n="city">City</label><select id="filterCity" name="city"><option value="" data-i18n="allCities">All Tunisia</option><option>Tunis</option><option>La Marsa</option><option>Sousse</option><option>Sfax</option><option>Nabeul</option><option>Hammamet</option><option>Monastir</option></select></div>
+              <div class="filter-field"><label for="filterCategory" data-i18n="category">Category</label><select id="filterCategory" name="category"><option value="" data-i18n="allCategories">All categories</option><option>Fashion</option><option>Beauty</option><option>Food</option><option>Travel</option><option>Lifestyle</option><option>Fitness</option><option>Tech</option></select></div>
+              <div class="filter-field"><label for="filterPlatform" data-i18n="platform">Platform</label><select id="filterPlatform" name="platform"><option value="" data-i18n="allPlatforms">All platforms</option><option>Instagram</option><option>TikTok</option><option>YouTube</option></select></div>
+              <div class="filter-field"><label for="filterAudience" data-i18n="audienceSize">Audience size</label><select id="filterAudience" name="audience"><option value="" data-i18n="anySize">Any size</option><option value="nano">Under 10K</option><option value="micro">10K–50K</option><option value="mid">50K–100K</option><option value="macro">100K+</option></select></div>
+              <div class="filter-field"><label for="filterLanguage" data-i18n="language">Language</label><select id="filterLanguage" name="language"><option value="" data-i18n="anyLanguage">Any language</option><option>Arabic</option><option>French</option><option>English</option></select></div>
+              <div class="filter-field filter-checkbox"><label><input id="filterGifting" type="checkbox" name="gifting"><span data-i18n="openToGifting">Open to gifting</span></label></div>
+            </form>
+            <div class="filter-note"><svg class="icon" aria-hidden="true"><use href="#i-sliders"></use></svg><span data-i18n="filterUrlNote">Your filters are reflected in the page URL, so you can share a search.</span></div>
+          </aside>
+
+          <div class="directory-results">
+            <div class="results-toolbar">
+              <div class="sort-wrap"><label for="sortCreators" class="sr-only" data-i18n="sortBy">Sort by</label><select id="sortCreators"><option value="featured" data-i18n="recommended">Recommended</option><option value="followers" data-i18n="mostFollowers">Most followers</option><option value="engagement" data-i18n="engagement">Engagement</option><option value="price" data-i18n="priceLowHigh">Price: low to high</option></select></div>
+            </div>
+            <div class="results-meta"><p id="resultCount" aria-live="polite">Showing 8 sample creators</p><span data-i18n="sampleOnly">Sample data only</span></div>
+            <div class="creator-grid" id="creatorGrid"></div>
+            <div class="directory-bottom"><button class="button button-secondary load-more" id="loadMore" type="button" hidden data-i18n="loadMore">Load more creators</button><p data-i18n="directoryFooter">Can't find the right profile? Tell us what you need and we'll help shape the shortlist.</p><button class="text-link" type="button" data-open-brief data-i18n="sendBrief">Send a campaign brief <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-section section-space" id="how-it-works" data-page="how">
+      <div class="container">
+        <div class="section-heading"><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="howEyebrow">A clearer way to collaborate</span></div><h2 data-i18n="howTitle" data-i18n-rich="true">From first idea to <i>final post.</i></h2><p data-i18n="howLede">A thoughtful process for both sides. No endless back-and-forth to get started.</p></div>
+        <figure class="how-editorial-photo"><img src="./assets/city-run.jpg" alt="Friends running together across a city bridge" loading="lazy" decoding="async"><figcaption>COMMUNITY FIRST / EDITORIAL PHOTO BY COTTONBRO STUDIO</figcaption></figure>
+        <div class="path-tabs" role="tablist" aria-label="Choose your journey"><button class="path-tab is-active" id="brandTab" role="tab" aria-selected="true" aria-controls="pathPanel" data-path="brand" data-i18n="forBrands">For brands</button><button class="path-tab" id="creatorTab" role="tab" aria-selected="false" aria-controls="pathPanel" data-path="creator" data-i18n="forCreators">For creators</button></div>
+        <div class="path-panel" id="pathPanel" role="tabpanel" aria-labelledby="brandTab"></div>
+      </div>
+    </section>
+
+    <section class="brand-section section-space" id="brands" data-page="brands">
+      <div class="container brand-feature">
+        <div class="brand-feature-copy"><div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span><span data-i18n="brandEyebrow">FOR BRANDS & AGENCIES</span></div><h2 data-i18n="brandTitle" data-i18n-rich="true">Good work starts with a <i>good match.</i></h2><p data-i18n="brandLede">Brief a campaign, compare relevant creators and keep the conversation organised. Start with a focused shortlist or ask for a managed recommendation.</p><ul class="check-list"><li><svg class="icon"><use href="#i-check"></use></svg><span data-i18n="brandPoint1">Discover by audience, city and content category</span></li><li><svg class="icon"><use href="#i-check"></use></svg><span data-i18n="brandPoint2">Review portfolio concepts and indicative packages</span></li><li><svg class="icon"><use href="#i-check"></use></svg><span data-i18n="brandPoint3">Send one structured brief instead of scattered DMs</span></li></ul><button class="button button-sea button-large" type="button" data-open-brief data-i18n="startBrief">Start your campaign brief <svg class="icon"><use href="#i-arrow"></use></svg></button><p class="brand-small-note" data-i18n="noCommitment">No commitment at this stage. Brief submissions stay in this demo browser.</p></div>
+        <div class="brand-board" aria-label="Illustrative campaign workspace interface"><div class="board-top"><span class="board-dot"></span><span class="board-dot"></span><span class="board-dot"></span><span class="board-title">CAMPAIGN / 001</span><span class="board-status">DRAFT</span></div><div class="board-body"><div class="board-kicker">YOUR NEXT COLLABORATION</div><h3>Summer, in good company.</h3><p>Illustrative campaign workspace</p><figure class="board-editorial-photo"><img src="./assets/padel-team.jpg" alt="Four women meeting on a padel court for an illustrative campaign moodboard" loading="lazy" decoding="async"><figcaption>COMMUNITY SPORT / VISUAL CONCEPT</figcaption></figure><div class="board-progress"><span style="width:68%"></span></div><div class="board-progress-label"><span>BRIEF COMPLETENESS</span><b>68%</b></div><div class="board-match-row"><div class="board-avatar board-avatar-one">MB</div><div class="board-match-copy"><b>Creator shortlist</b><span>3 profiles selected · demo</span></div><span class="board-arrow">↗</span></div><div class="board-match-row"><div class="board-avatar board-avatar-two">AK</div><div class="board-match-copy"><b>Campaign details</b><span>Audience and deliverables</span></div><span class="board-arrow">↗</span></div></div><div class="board-foot"><span>PREVIEW ONLY</span><span>talent.tn / workspace</span></div></div>
+      </div>
+    </section>
+
+    <section class="creator-section section-space" id="creators-hub" data-page="creators">
+      <div class="container creator-feature">
+        <div class="creator-feature-art"><img class="creator-feature-image" src="./assets/pilates.jpg" alt="Pilates training as an illustrative creator portfolio scene" loading="lazy" decoding="async"><div class="creator-art-caption">YOUR WORK,<br><i>IN THE FRAME.</i></div><div class="creator-art-cards"><span>01 / PORTFOLIO</span><span>02 / RATE CARD</span><span>03 / OPPORTUNITIES</span></div><span class="creator-art-credit">EDITORIAL PHOTO / AHMET KURT · PEXELS</span></div>
+        <div class="creator-feature-copy"><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="creatorEyebrow">FOR CREATORS</span></div><h2 data-i18n="creatorTitle" data-i18n-rich="true">Turn your audience into <i>opportunity.</i></h2><p data-i18n="creatorLede">Build a profile that gives brands more than a follower count. Show your work, explain your style and make it easier for the right partnerships to find you.</p><div class="creator-benefits"><div><b>01</b><span data-i18n="creatorBenefit1">A shareable portfolio for your best work</span></div><div><b>02</b><span data-i18n="creatorBenefit2">A clear space for your services and rates</span></div><div><b>03</b><span data-i18n="creatorBenefit3">Relevant paid and gifting opportunities</span></div></div><button class="button button-primary button-large" type="button" data-open-creator data-i18n="applyToJoin">Apply to join <svg class="icon"><use href="#i-arrow"></use></svg></button><p class="section-footnote" data-i18n="creatorApplyNote">Applications in this preview are saved locally and are not reviewed by a live team.</p></div>
+      </div>
+    </section>
+
+    <section class="gifting-section section-space" id="gifting" data-page="gifting">
+      <div class="container">
+        <div class="section-heading section-heading-split"><div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="giftingEyebrow">A different kind of first hello</span></div><h2 data-i18n="giftingTitle" data-i18n-rich="true">Good things are <i>worth sharing.</i></h2><p data-i18n="giftingLede">A gifting board for product, place and experience collaborations. These sample offers illustrate how opportunities could work.</p></div><button class="button button-secondary" type="button" data-open-brief data-i18n="createGifting">Create a gifting campaign</button></div>
+        <div class="gifting-grid" id="giftingGrid"></div>
+        <p class="section-footnote" data-i18n="giftingDisclaimer">All opportunities below are demo concepts, not live offers from real businesses.</p>
+      </div>
+    </section>
+
+    <section class="pricing-section section-space" id="pricing" data-page="brands">
+      <div class="container pricing-layout">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="pricingEyebrow">Simple starting point</span></div><h2 data-i18n="pricingTitle" data-i18n-rich="true">Browse freely.<br><i>Build with intent.</i></h2><p data-i18n="pricingLede">The business model is still being shaped. Here is a proposed structure, with no invented prices or commitments.</p><button class="text-link" type="button" data-open-brief data-i18n="talkPricing">Talk through your needs <svg class="icon"><use href="#i-arrow"></use></svg></button></div>
+        <div class="pricing-cards"><article class="pricing-card"><span class="plan-label">01 / EXPLORE</span><h3>Explore</h3><p>For teams getting to know the local creator landscape.</p><ul><li>Browse public profiles</li><li>Save a shortlist</li><li>Explore portfolio concepts</li></ul><span class="plan-price" data-i18n="freeToBrowse">Free to browse</span></article><article class="pricing-card pricing-card-featured"><span class="plan-label">02 / GROW</span><h3>Grow</h3><p>For teams planning regular creator partnerships.</p><ul><li>Structured campaign briefs</li><li>Shortlist and compare</li><li>Campaign coordination options</li></ul><span class="plan-price" data-i18n="pricingToConfirm">Pricing to be confirmed</span></article><article class="pricing-card"><span class="plan-label">03 / MANAGED</span><h3>Managed</h3><p>For teams that want support from brief to delivery.</p><ul><li>Campaign strategy</li><li>Creator recommendations</li><li>Coordination and reporting</li></ul><span class="plan-price" data-i18n="customScope">Scoped to each campaign</span></article></div>
+      </div>
+      <div class="container pricing-disclaimer" data-i18n="pricingDisclaimer">Proposal only. Plans, fees, invoicing, VAT treatment and payment terms are not final and will be confirmed before launch.</div>
+    </section>
+
+    <section class="trust-section section-space" id="trust" data-page="creators">
+      <div class="container trust-layout"><div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="trustEyebrow">Trust is earned, not designed</span></div><h2 data-i18n="trustTitle" data-i18n-rich="true">Clear signals.<br><i>Honest context.</i></h2><p data-i18n="trustLede">A polished profile is not proof on its own. A real marketplace needs transparent sources, clear permissions and a process for resolving issues.</p></div><div class="trust-principles"><article><span>01</span><div><h3 data-i18n="trustOneTitle">Verification has levels</h3><p data-i18n="trustOneText">Identity, account ownership and audience review are different checks. Each should be explained separately.</p></div></article><article><span>02</span><div><h3 data-i18n="trustTwoTitle">Metrics need a source</h3><p data-i18n="trustTwoText">Creator-reported figures must be labelled. Connected-account data should show when it was last refreshed.</p></div></article><article><span>03</span><div><h3 data-i18n="trustThreeTitle">Work needs permission</h3><p data-i18n="trustThreeText">Portfolio content should be uploaded by its owner or displayed with the required brand and creator permissions.</p></div></article></div></div>
+    </section>
+
+    <section class="faq-section section-space" id="faq" data-page="faq">
+      <div class="container faq-layout"><div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="faqEyebrow">The useful details</span></div><h2 data-i18n="faqTitle" data-i18n-rich="true">A few things<br><i>worth knowing.</i></h2><p data-i18n="faqLede">The questions brands and creators usually ask before starting.</p><a class="text-link" href="/contact" data-page-route="contact" data-i18n="contactUs">Contact the team <svg class="icon"><use href="#i-arrow"></use></svg></a><figure class="faq-editorial-photo"><img src="./assets/healthy-bowl.jpg" alt="A fresh breakfast bowl as a lifestyle collaboration concept" loading="lazy" decoding="async"><figcaption>ANTONI SHKRABA · PEXELS / SAMPLE VISUAL</figcaption></figure></div><div class="faq-list">
+        <details><summary data-i18n="faq1q">Are these real creator profiles?</summary><p data-i18n="faq1a">No. The names, handles, figures, rates and portfolio concepts in this preview are illustrative demo data. They must be replaced with creator-submitted information and permissioned work before launch.</p></details>
+        <details><summary data-i18n="faq2q">Does talent.tn take a commission?</summary><p data-i18n="faq2a">The commercial model has not been finalised. Subscription, managed-service and commission options need to be tested against local buying behaviour and payment constraints.</p></details>
+        <details><summary data-i18n="faq3q">How are creator metrics checked?</summary><p data-i18n="faq3a">The intended product distinguishes creator-reported data from connected-account data. No API connection or independent audience verification is active in this static preview.</p></details>
+        <details><summary data-i18n="faq4q">Can a creator choose which information is public?</summary><p data-i18n="faq4a">The production product should let creators control profile visibility, rate visibility and contact privacy. This preview contains no real account or privacy controls.</p></details>
+        <details><summary data-i18n="faq5q">How do campaign requests work here?</summary><p data-i18n="faq5a">The brief wizard demonstrates the intended flow. Submissions are stored only in this browser's local storage and are not delivered to a team or CRM.</p></details>
+        <details><summary data-i18n="faq6q">Can I use WhatsApp to discuss a campaign?</summary><p data-i18n="faq6a">WhatsApp is planned as a first-class contact option. A real business number and WhatsApp Business integration must be configured before the contact handoff can go live.</p></details>
+      </div></div>
+    </section>
+
+    <section class="about-section section-space" id="about" data-page="about">
+    <div class="container about-layout"><div><div class="eyebrow"><span class="eyebrow-line"></span><span>ABOUT TALENT.TN</span></div><h2>Local context.<br><i>Better collaboration.</i></h2><figure class="about-editorial-photo"><img src="./assets/coast.jpg" alt="A Mediterranean coastal town used as editorial inspiration" loading="lazy" decoding="async"><figcaption>UMUT RAW · PEXELS / MEDITERRANEAN VISUAL REFERENCE</figcaption></figure></div><div><p>talent.tn is being shaped as a practical meeting point for Tunisian brands, agencies and independent creators. The idea is simple: make discovery more considered, put the work ahead of vanity metrics and give both sides a clearer way to agree on a collaboration.</p><p class="about-note">This preview is a product prototype, not a statement about a registered legal entity, launched marketplace or active creator network. The founding story, team details and operating model will be added when they are confirmed.</p></div></div>
+  </section>
+
+  <section class="contact-section" id="contact" data-page="contact"><div class="container contact-inner"><div><div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span><span data-i18n="contactEyebrow">LET'S MAKE THE RIGHT INTRODUCTION</span></div><h2 data-i18n="contactTitle">Have a brief in mind?</h2><p data-i18n="contactLede">Tell us what you're working on. Start with a few details and shape the rest as you go.</p></div><div class="contact-actions"><button class="button button-sea button-large" type="button" data-open-brief data-i18n="startCampaign">Start a campaign <svg class="icon"><use href="#i-arrow"></use></svg></button><span class="contact-email">hello@talent.tn <span class="contact-placeholder">PLACEHOLDER</span></span><span data-i18n="contactSetup">Contact details shown are launch placeholders and must be confirmed.</span></div></div></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main"><div class="footer-brand"><a class="brand" href="/" data-page-route="home"><span class="brand-mark">t.</span><span class="brand-word">talent<span>.tn</span></span></a><p data-i18n="footerTagline">Built for Tunisia. Made for meaningful collaborations.</p><span class="footer-demo" data-i18n="demoLabel">DEMO ENVIRONMENT</span></div><div class="footer-column"><h3 data-i18n="discover">Discover</h3><a href="/discover" data-page-route="discover" data-i18n="navDiscover">Creators</a><a href="/discover#work" data-page-route="discover" data-i18n="workShowcase">Work showcase</a><a href="/gifting" data-page-route="gifting" data-i18n="navGifting">Gifting</a></div><div class="footer-column"><h3 data-i18n="forBrands">For brands</h3><a href="/brands" data-page-route="brands" data-i18n="overview">Overview</a><a href="/how-it-works" data-page-route="how" data-i18n="navHow">How it works</a><a href="/brands#pricing" data-page-route="brands" data-i18n="pricing">Pricing</a></div><div class="footer-column"><h3 data-i18n="forCreators">For creators</h3><a href="/creators" data-page-route="creators" data-i18n="joinNetwork">Join the network</a><a href="/creators#trust" data-page-route="creators" data-i18n="trustSafety">Trust & safety</a><a href="/faq" data-page-route="faq" data-i18n="faq">FAQ</a></div><div class="footer-column"><h3 data-i18n="company">Company</h3><a href="/contact" data-page-route="contact" data-i18n="contact">Contact</a><a href="/about" data-page-route="about" data-about-link data-i18n="about">About</a><a href="/about#legal-note" data-page-route="about" data-i18n="legal">Legal</a></div></div>
+    <div class="container footer-bottom"><span>© <span id="year">2026</span> talent.tn</span><span data-i18n="footerMade">Made in Tunisia, with care.</span><span id="legal-note" data-i18n="legalNote">Legal pages and policies require review before launch.</span></div>
+  </footer>
+
+  <div class="compare-tray" id="compareTray" hidden><div><b id="compareCount">0 / 3</b><span data-i18n="compareSelected">creators selected to compare</span></div><div><button class="text-button" id="clearCompare" type="button" data-i18n="clear">Clear</button><button class="button button-primary" id="openCompare" type="button" data-i18n="compare">Compare</button></div></div>
+
+  <dialog class="app-dialog profile-dialog" id="profileDialog" aria-labelledby="profileDialogTitle"><div class="dialog-shell"><div class="dialog-top"><span class="dialog-kicker" data-i18n="creatorProfile">CREATOR PROFILE</span><button class="icon-button dialog-close" type="button" data-close-dialog aria-label="Close dialog"><svg class="icon"><use href="#i-x"></use></svg></button></div><div id="profileDialogContent"></div></div></dialog>
+  <dialog class="app-dialog action-dialog" id="actionDialog" aria-labelledby="actionDialogTitle"><div class="dialog-shell"><div class="dialog-top"><span class="dialog-kicker" id="actionDialogKicker">TALENT.TN</span><button class="icon-button dialog-close" type="button" data-close-dialog aria-label="Close dialog"><svg class="icon"><use href="#i-x"></use></svg></button></div><h2 id="actionDialogTitle" class="dialog-title"></h2><div id="actionDialogContent"></div></div></dialog>
+  <dialog class="app-dialog shortlist-dialog" id="shortlistDialog" aria-labelledby="shortlistDialogTitle"><div class="dialog-shell"><div class="dialog-top"><span class="dialog-kicker" data-i18n="yourSelection">YOUR SELECTION</span><button class="icon-button dialog-close" type="button" data-close-dialog aria-label="Close dialog"><svg class="icon"><use href="#i-x"></use></svg></button></div><h2 class="dialog-title" id="shortlistDialogTitle" data-i18n="shortlist">Shortlist</h2><div id="shortlistContent"></div></div></dialog>
+  <dialog class="app-dialog compare-dialog" id="compareDialog" aria-labelledby="compareDialogTitle"><div class="dialog-shell"><div class="dialog-top"><span class="dialog-kicker" data-i18n="sideBySide">SIDE BY SIDE</span><button class="icon-button dialog-close" type="button" data-close-dialog aria-label="Close dialog"><svg class="icon"><use href="#i-x"></use></svg></button></div><h2 class="dialog-title" id="compareDialogTitle" data-i18n="compareCreators">Compare creators</h2><div id="compareContent"></div></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="resume-brief" id="resumeBrief" hidden><span data-i18n="savedBrief">You have a saved brief in progress.</span><button type="button" id="resumeBriefButton" data-i18n="resume">Resume</button><button type="button" id="discardBriefButton" aria-label="Discard saved brief">×</button></div>
+</body>
+</html>
